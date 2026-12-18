@@ -19,7 +19,7 @@ python -m http.server 8765
 - `articles/pesni-dlya-dorogi-domoy/index.html` — музыкальная подборка;
 - `articles/kogo-slushat-segodnya/index.html` — материал рубрики «Свежий звук»;
 - `articles/chto-takoe-sempl/index.html` — объяснение из рубрики «Объясни маме»;
-- `articles/kto-takoy-tima-ishchet-svet/index.html` — знакомство из рубрики «Кто это?»;
+- `articles/lucy-bedroque/index.html` — статья из рубрики «Кто это?»;
 - `assets/css/styles.css` — общие стили и оформление главной;
 - `assets/css/article.css` — оформление страницы статьи;
 - `assets/css/playlist.css` — оформление подборки;

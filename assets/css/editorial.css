@@ -135,6 +135,16 @@
 .story-art--artist .story-art-mark {
   color: var(--orange);
 }
+.story-art--lucy {
+  background: #d7d0de;
+  color: var(--ink);
+}
+.story-art--lucy .story-art-word {
+  font-size: clamp(45px, 5vw, 75px);
+}
+.story-art--lucy .story-art-mark {
+  color: var(--orange);
+}
 
 .story-intro {
   padding: 32px 0;
@@ -276,6 +286,103 @@
   color: var(--ink);
 }
 
+/* Artist profile */
+.profile-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 770px) minmax(240px, 1fr);
+  gap: clamp(45px, 8vw, 130px);
+}
+.profile-layout h2 {
+  margin-bottom: 36px;
+}
+.profile-track {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 7px;
+  max-width: 700px;
+  margin-top: 40px;
+  padding: 22px 26px;
+  border-left: 7px solid var(--orange);
+  background: var(--white);
+  color: var(--ink);
+}
+.profile-track span {
+  color: #b94d0c;
+  font-size: 11px;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.profile-track b {
+  font-family: "Arial Black", Arial, sans-serif;
+  font-size: 25px;
+  letter-spacing: -0.05em;
+}
+.profile-track strong {
+  margin-top: 4px;
+  font-size: 12px;
+}
+.profile-track:hover strong {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.profile-aside {
+  align-self: start;
+  padding: 28px;
+  background: var(--ink);
+  color: var(--paper);
+}
+.profile-aside .eyebrow {
+  color: #ffad6e;
+}
+.profile-aside ol {
+  margin: 22px 0;
+  padding: 0;
+  list-style: none;
+}
+.profile-aside li {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 17px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.35);
+}
+.profile-aside li b {
+  font-family: "Arial Black", Arial, sans-serif;
+  font-size: 30px;
+}
+.profile-aside li span,
+.profile-aside p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.profile-outro {
+  padding: 80px 0 90px;
+  background: #d7d0de;
+  color: var(--ink);
+}
+.profile-outro h2 {
+  max-width: 850px;
+  margin: 12px 0 25px;
+  font-size: clamp(45px, 5vw, 70px);
+}
+.profile-outro p {
+  max-width: 670px;
+  margin: 0 0 30px;
+  font-size: 17px;
+  line-height: 1.6;
+}
+.profile-outro p a {
+  color: #a8420a;
+  font-weight: 800;
+}
+.profile-outro p a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
 @media (max-width: 900px) {
   .story-hero-grid {
     grid-template-columns: 1fr 1fr;
@@ -291,6 +398,10 @@
   }
   .story-card h3 {
     font-size: 25px;
+  }
+  .profile-layout {
+    grid-template-columns: minmax(0, 1fr) 230px;
+    gap: 35px;
   }
 }
 
@@ -319,6 +430,9 @@
   }
   .story-art-word {
     font-size: clamp(58px, 13vw, 84px);
+  }
+  .story-art--lucy .story-art-word {
+    font-size: clamp(43px, 10vw, 70px);
   }
   .story-art-mark {
     font-size: 95px;
@@ -360,5 +474,17 @@
   }
   .story-next .pill {
     margin-top: 28px;
+  }
+  .profile-layout {
+    display: block;
+  }
+  .profile-aside {
+    margin-top: 45px;
+  }
+  .profile-track b {
+    font-size: 22px;
+  }
+  .profile-outro {
+    padding: 60px 0;
   }
 }
