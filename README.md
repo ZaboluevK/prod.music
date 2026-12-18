@@ -16,8 +16,10 @@ python -m http.server 8765
 
 - `index.html` — разметка главной страницы;
 - `articles/odin-hit-dva-pokoleniya/index.html` — пример страницы статьи;
+- `rubrics/mezhdu-pokoleniyami/index.html` — страница рубрики «Между поколениями»;
 - `assets/css/styles.css` — общие стили и оформление главной;
 - `assets/css/article.css` — оформление страницы статьи;
+- `assets/css/rubric.css` — оформление страницы рубрики;
 - `assets/icons/favicon.svg` — иконка сайта.
 
 Герои и их реплики в статье вымышлены и служат примером редакционного формата.
