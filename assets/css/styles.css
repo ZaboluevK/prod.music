@@ -331,6 +331,13 @@ a:focus-visible {
   flex-direction: column;
   overflow: hidden;
 }
+.card-link {
+  display: block;
+}
+.card-link:hover h3 {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
 .card-visual {
   position: relative;
   min-height: 242px;
