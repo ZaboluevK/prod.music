@@ -15,6 +15,7 @@ python -m http.server 8765
 ## Структура
 
 - `index.html` — разметка главной страницы;
+- `about/index.html` — информация о проекте и ссылки на рубрики;
 - `articles/odin-hit-dva-pokoleniya/index.html` — пример страницы статьи;
 - `articles/pesni-dlya-dorogi-domoy/index.html` — музыкальная подборка;
 - `articles/kogo-slushat-segodnya/index.html` — материал рубрики «Свежий звук»;
@@ -23,8 +24,9 @@ python -m http.server 8765
 - `assets/css/styles.css` — общие стили и оформление главной;
 - `assets/css/article.css` — оформление страницы статьи;
 - `assets/css/playlist.css` — оформление подборки;
+- `assets/css/about.css` — оформление страницы «О проекте»;
 - `assets/css/editorial.css` — общие стили трёх новых материалов;
 - `assets/icons/favicon.svg` — иконка сайта.
 
 Герои и их реплики в статье вымышлены и служат примером редакционного формата.
-Ссылки на музыку открывают Apple Music. Страница «О проекте» пока представлена блоком на главной.
+Ссылки на музыку открывают Apple Music.
