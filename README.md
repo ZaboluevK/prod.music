@@ -1,6 +1,6 @@
 # prod.music
 
-Визуальный прототип главной страницы музыкального интернет-медиа **prod.**
+Визуальный прототип музыкального интернет-медиа **prod.**
 
 ## Просмотр
 
@@ -17,10 +17,14 @@ python -m http.server 8765
 - `index.html` — разметка главной страницы;
 - `articles/odin-hit-dva-pokoleniya/index.html` — пример страницы статьи;
 - `articles/pesni-dlya-dorogi-domoy/index.html` — музыкальная подборка;
+- `articles/kogo-slushat-segodnya/index.html` — материал рубрики «Свежий звук»;
+- `articles/chto-takoe-sempl/index.html` — объяснение из рубрики «Объясни маме»;
+- `articles/kto-takoy-tima-ishchet-svet/index.html` — знакомство из рубрики «Кто это?»;
 - `assets/css/styles.css` — общие стили и оформление главной;
 - `assets/css/article.css` — оформление страницы статьи;
 - `assets/css/playlist.css` — оформление подборки;
+- `assets/css/editorial.css` — общие стили трёх новых материалов;
 - `assets/icons/favicon.svg` — иконка сайта.
 
 Герои и их реплики в статье вымышлены и служат примером редакционного формата.
-Остальные материалы и ссылки внутри прототипа демонстрационные.
+Ссылки на музыку открывают Apple Music. Страница «О проекте» пока представлена блоком на главной.

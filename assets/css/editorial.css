@@ -1,0 +1,364 @@
+/* Shared layout for the three editorial rubrics. */
+.story-hero {
+  padding: 28px 0 0;
+  background: var(--paper);
+}
+
+.story-breadcrumbs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 28px;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.story-breadcrumbs a:hover,
+.story-text a:hover,
+.story-card a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+.story-breadcrumbs span:last-child {
+  color: #647476;
+}
+
+.story-hero-grid {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  min-height: 490px;
+}
+
+.story-hero-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 48px 7% 54px 0;
+}
+
+.story-hero-copy .eyebrow,
+.story-section .eyebrow {
+  color: var(--orange);
+}
+
+.story-hero h1 {
+  max-width: 760px;
+  margin: 22px 0;
+  color: var(--ink);
+  font-size: clamp(58px, 6.3vw, 100px);
+}
+
+.story-hero h1 em {
+  color: var(--orange);
+  font-style: normal;
+}
+
+.story-dek {
+  max-width: 580px;
+  margin: 0;
+  font-size: 20px;
+  line-height: 1.45;
+}
+
+.story-byline {
+  margin-top: auto;
+  padding-top: 34px;
+  color: var(--ink);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.story-art {
+  position: relative;
+  display: grid;
+  min-height: 480px;
+  place-items: center;
+  overflow: hidden;
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.story-art::before,
+.story-art::after {
+  position: absolute;
+  width: 70%;
+  aspect-ratio: 1;
+  border: 2px solid currentColor;
+  border-radius: 50%;
+  content: "";
+  opacity: 0.25;
+}
+
+.story-art::before {
+  transform: translate(-28%, -30%);
+}
+.story-art::after {
+  transform: translate(35%, 27%);
+}
+
+.story-art-word {
+  position: relative;
+  z-index: 1;
+  max-width: 92%;
+  font-family: "Arial Black", Arial, sans-serif;
+  font-size: clamp(55px, 6vw, 95px);
+  font-weight: 900;
+  letter-spacing: -0.09em;
+  line-height: 0.88;
+  text-align: center;
+  transform: rotate(-9deg);
+}
+
+.story-art-mark {
+  position: absolute;
+  right: 7%;
+  bottom: 5%;
+  color: var(--orange);
+  font-family: "Arial Black", Arial, sans-serif;
+  font-size: 130px;
+  line-height: 1;
+}
+
+.story-art--sample {
+  background: var(--orange);
+  color: var(--paper);
+}
+.story-art--sample .story-art-mark {
+  color: var(--ink);
+}
+.story-art--artist {
+  background: #e6d6bc;
+  color: var(--ink);
+}
+.story-art--artist .story-art-mark {
+  color: var(--orange);
+}
+
+.story-intro {
+  padding: 32px 0;
+  border-block: 1px solid var(--ink);
+}
+
+.story-intro .wrap {
+  display: grid;
+  grid-template-columns: 180px minmax(0, 770px);
+  gap: 50px;
+}
+
+.story-intro .eyebrow {
+  color: var(--orange);
+}
+.story-intro p {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.story-section {
+  padding: 85px 0;
+}
+.story-section--tint {
+  background: #eadcc9;
+}
+.story-section--dark {
+  background: var(--ink);
+  color: var(--paper);
+}
+.story-section h2 {
+  max-width: 900px;
+  margin: 13px 0 32px;
+  color: var(--ink);
+  font-size: clamp(46px, 5vw, 70px);
+}
+.story-section--dark h2 {
+  color: var(--paper);
+}
+
+.story-text {
+  max-width: 770px;
+  font-size: 18px;
+  line-height: 1.7;
+}
+.story-text p {
+  margin: 0 0 24px;
+}
+.story-text a {
+  color: #ca5510;
+  font-weight: 800;
+}
+.story-section--dark .story-text a {
+  color: #ffad6e;
+}
+
+.story-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.story-card {
+  display: flex;
+  flex-direction: column;
+  min-height: 340px;
+  padding: 28px;
+  background: var(--white);
+  color: var(--ink);
+}
+.story-card--orange {
+  background: var(--orange);
+  color: var(--white);
+}
+.story-card--teal {
+  background: var(--ink);
+  color: var(--paper);
+}
+.story-card-number {
+  color: var(--orange);
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 0.1em;
+}
+.story-card--orange .story-card-number,
+.story-card--teal .story-card-number {
+  color: #ffd2ad;
+}
+.story-card h3 {
+  margin: 42px 0 15px;
+  font-family: "Arial Black", Arial, sans-serif;
+  font-size: 31px;
+  letter-spacing: -0.05em;
+  line-height: 1.07;
+}
+.story-card p {
+  margin: 0 0 28px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+.story-card a {
+  margin-top: auto;
+  font-size: 13px;
+  font-weight: 900;
+}
+
+.story-callout {
+  max-width: 900px;
+  margin: 45px 0 0;
+  padding: 24px 28px;
+  border-left: 7px solid var(--orange);
+  background: var(--white);
+  color: var(--ink);
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.45;
+}
+
+.story-next {
+  padding: 70px 0;
+  background: var(--orange);
+  color: var(--white);
+}
+.story-next .wrap {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+}
+.story-next h2 {
+  margin: 13px 0 0;
+  font-size: clamp(42px, 5vw, 70px);
+}
+.story-next .pill {
+  border-color: var(--white);
+  background: var(--white);
+  color: var(--ink);
+}
+
+@media (max-width: 900px) {
+  .story-hero-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .story-hero h1 {
+    font-size: 60px;
+  }
+  .story-grid {
+    gap: 12px;
+  }
+  .story-card {
+    padding: 20px;
+  }
+  .story-card h3 {
+    font-size: 25px;
+  }
+}
+
+@media (max-width: 700px) {
+  .story-hero {
+    padding-top: 18px;
+  }
+  .story-breadcrumbs {
+    font-size: 10px;
+    margin-bottom: 12px;
+  }
+  .story-hero-grid {
+    display: block;
+  }
+  .story-hero-copy {
+    padding: 35px 0 42px;
+  }
+  .story-hero h1 {
+    font-size: clamp(53px, 13vw, 78px);
+  }
+  .story-dek {
+    font-size: 17px;
+  }
+  .story-art {
+    min-height: 330px;
+  }
+  .story-art-word {
+    font-size: clamp(58px, 13vw, 84px);
+  }
+  .story-art-mark {
+    font-size: 95px;
+  }
+  .story-intro .wrap {
+    display: block;
+  }
+  .story-intro p {
+    margin-top: 15px;
+    font-size: 18px;
+  }
+  .story-section {
+    padding: 60px 0;
+  }
+  .story-section h2 {
+    font-size: 48px;
+  }
+  .story-text {
+    font-size: 16px;
+  }
+  .story-grid {
+    display: block;
+  }
+  .story-card {
+    min-height: 280px;
+    margin-top: 12px;
+  }
+  .story-card h3 {
+    margin-top: 35px;
+  }
+  .story-callout {
+    font-size: 17px;
+  }
+  .story-next {
+    padding: 55px 0;
+  }
+  .story-next .wrap {
+    display: block;
+  }
+  .story-next .pill {
+    margin-top: 28px;
+  }
+}
